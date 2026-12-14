@@ -6,7 +6,6 @@
   <a href="#spotlight-syncify">Spotlight</a> ·
   <a href="#projects">Projects</a> ·
   <a href="#more-projects">More projects</a> ·
-  <a href="#tech-stack">Tech stack</a> ·
   <a href="#activity">Activity</a> ·
   <a href="#how-i-work">How I work</a>
 </p>
@@ -19,30 +18,18 @@
 
 <p align="center">
   <a href="https://github.com/MadManJohnSmith/Syncify">
-    <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/dashboard.png" width="100%" alt="Syncify dashboard with the library overview, sources per service and download statistics">
+    <img src="assets/syncify-flow.svg" width="100%" alt="Syncify imports your library from Qobuz, Tidal, Spotify, Deezer, SoundCloud and Apple Music, matches tracks by ISRC, removes duplicates, verifies every file and saves a plain folder of FLAC files with synced lyrics and covers.">
   </a>
 </p>
 
 <p align="center">
   <strong>Your entire music library. Maximum quality. Under your control.</strong><br>
-  Import from Qobuz, Tidal, Spotify, Deezer, SoundCloud and Apple Music, and keep real FLAC files<br>
-  with synced lyrics, ready for any player.
+  Leave any streaming service without leaving your music behind.
 </p>
 
 <p align="center">
   <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><img src="assets/buttons/download-syncify.svg" height="44" alt="Download Syncify"></a>
 </p>
-
-<details>
-<summary><b>More screenshots</b></summary>
-<br>
-
-| | |
-|---|---|
-| <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/library.png" alt="Syncify library: your whole catalog in one table"> | <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/lyrics.png" alt="Synced lyrics in the built-in player"> |
-| <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/downloads.png" alt="Download queue with threads and retries"> | <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/services.png" alt="Six services connected during onboarding"> |
-
-</details>
 
 ## Projects
 
@@ -67,7 +54,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/phone-server.svg" width="100%" alt="Fun fact: my media server is a phone that can't boot Android anymore. A Poco X3 Pro hit that model's known sudden-death failure; recovery mode still boots and runs the whole stack, with encrypted off-device backups."></a>
+  <a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/phone-server.svg" width="100%" alt="Fun fact: my media server is a phone that can't boot Android anymore. It starts from TWRP recovery on its own and runs the whole media stack with zero open ports, a self-healing loop every 5 seconds and under 5 watts."></a>
 </p>
 
 ## More projects
@@ -78,31 +65,17 @@
   [API](https://github.com/MadManJohnSmith/RehabWeb-Api)): a physiotherapy web platform, built as
   my thesis project. Angular + Django REST Framework + MySQL.
 
-## Tech stack
-
-<p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Tech stack: Languages: Rust, Python, TypeScript, Dart, Bash, C#; Apps: Vue 3, Angular, Tauri 2, Flutter, Tailwind CSS; Backend &amp; data: Django REST Framework, SQLite, MySQL; Infrastructure: Linux, Docker, systemd, Tailscale, Cloudflare Zero Trust, Oracle Cloud; Quality &amp; ops: GitHub Actions, Prometheus, Grafana">
-</p>
-
 ## Activity
 
 <p align="center">
-  <picture>
-    <img src="/github-metrics.svg" alt="GitHub metrics: activity, repositories, languages and contribution calendar">
-  </picture>
+  <img src="assets/activity.svg" width="100%" alt="Commit activity in public repositories over the last 30 days, refreshed daily.">
 </p>
 
 ## How I work
 
-<details>
-<summary><b>Three rules you can see in the code</b></summary>
-<br>
-
-| No hidden state | Failures report themselves | Recovery is written first |
-|---|---|---|
-| Services run from explicit scripts you can inspect when something breaks. | Monitoring and alerts tell me before anyone else notices. | Every project ships a runbook with step-by-step triage. |
-
-</details>
+<p align="center">
+  <img src="assets/man-alan.svg" width="100%" alt="How I work, as a manual page: no hidden state, failures report themselves, recovery is written first.">
+</p>
 
 ---
 
