@@ -1,59 +1,72 @@
-### Hola, soy Alan
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Alan, MadManJohnSmith. Sistemas que se mantienen solos: infraestructura autogestionada, apps de escritorio y herramientas de ingeniería.">
+</p>
 
-Construyo sistemas que se mantienen solos. Me interesan los servidores pequeños, la
-automatización que no necesita que estés mirando, y el código que alguien más pueda auditar.
+<p align="center">
+  <a href="#proyectos">Proyectos</a> ·
+  <a href="#más-proyectos">Más proyectos</a> ·
+  <a href="#tecnologías">Tecnologías</a> ·
+  <a href="#actividad">Actividad</a> ·
+  <a href="#cómo-trabajo">Cómo trabajo</a>
+</p>
 
-### Lo que hago
+Construyo sistemas que se mantienen solos: servidores de bajo consumo que se recuperan sin
+supervisión, aplicaciones de escritorio que devuelven a cada persona el control de sus datos
+y herramientas que auditan código con evidencia verificable.
 
-- **Servidores domésticos que no gastan nada.** El proyecto del que más presumo es
-  [ezarr-stack](https://github.com/MadManJohnSmith/ezarr-stack): un servidor completo de
-  medios y *arr corriendo **dentro de un teléfono Android muerto**. Chroot sobre TWRP,
-  sin Docker y sin systemd, 7 GB de RAM, consumo eléctrico ridículo.
-- **Software de escritorio.** [Syncify](https://github.com/MadManJohnSmith/Syncify) es una
-  app Tauri (Rust + Vue) para tener tu música en máxima calidad y bajo tu control:
-  importar, migrar y descargar tu catálogo desde Qobuz, Tidal, Spotify, Deezer y SoundCloud.
-- **Auditoría automática.** [Improvement](https://github.com/MadManJohnSmith/Improvement)
-  revisa un repositorio y repara lo que encuentra, con hallazgos verificados contra tus
-  propias pruebas en vez de suposiciones.
+Me importa que el software sea fácil de entender, de observar y de recuperar cuando algo
+falla, y que cualquier otra persona pueda revisarlo.
 
-### Proyectos
+## Proyectos
 
-| | |
-|---|---|
-| [ezarr-stack](https://github.com/MadManJohnSmith/ezarr-stack) | Servidor de medios y *arr en Android con chroot. Instalable en un solo comando. |
-| [Syncify](https://github.com/MadManJohnSmith/Syncify) | Gestor de música FLAC en Rust + Vue + Tauri. |
-| [Improvement](https://github.com/MadManJohnSmith/Improvement) | Auditoría y reparación de repositorios con agentes locales. |
-| [oci-a1-capacity](https://github.com/MadManJohnSmith/oci-a1-capacity) | Instancia OCI Always Free que se recupera sola. |
-| [RehabWeb](https://github.com/MadManJohnSmith/RehabWeb-WebApp) · [API](https://github.com/MadManJohnSmith/RehabWeb-Api) | Proyecto de tesis: fisioterapia en web (Django + TypeScript). |
+<p align="center">
+<a href="https://github.com/MadManJohnSmith/Syncify"><img src="assets/cards/syncify.svg" width="49%" alt="Syncify: Tu biblioteca musical en máxima calidad y bajo tu control: importa, migra y descarga desde seis servicios."></a>
+<a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/cards/ezarr-stack.svg" width="49%" alt="ezarr-stack: Servidor multimedia autogestionado para ARM64 y teléfonos Android reciclados, sin Docker ni systemd."></a>
+<br>
+<a href="https://github.com/MadManJohnSmith/catpart-parser"><img src="assets/cards/catpart-parser.svg" width="49%" alt="catpart-parser: Lee archivos CATIA V5 sin instalar CATIA, con un visor que corre en el navegador."></a>
+<a href="https://github.com/MadManJohnSmith/Improvement"><img src="assets/cards/improvement.svg" width="49%" alt="Improvement: Audita tu repositorio y verifica cada arreglo contra tus propias pruebas. El commit es tuyo."></a>
+<br>
+<a href="https://github.com/MadManJohnSmith/IPG-Carla"><img src="assets/cards/ipg-carla.svg" width="49%" alt="IPG-Carla: Puente de co-simulación SIL/HIL asíncrono entre IPG CarMaker y CARLA Simulator."></a>
+<a href="https://github.com/MadManJohnSmith/oci-a1-capacity"><img src="assets/cards/oci-a1-capacity.svg" width="49%" alt="oci-a1-capacity: Consigue tu instancia OCI Ampere A1 sin vigilar la consola: reintenta, reconcilia y avisa."></a>
+<br>
+</p>
 
-### Cómo trabajo
+## Más proyectos
 
-Un par de reglas que se notan en el código:
+- [**LoboApp**](https://github.com/MadManJohnSmith/LoboApp): guía el proceso de titulación en la
+  BUAP como un recorrido por niveles. Sin conexión y sin cuenta. Flutter.
+- **RehabWeb** ([Web App](https://github.com/MadManJohnSmith/RehabWeb-WebApp) ·
+  [API](https://github.com/MadManJohnSmith/RehabWeb-Api)): plataforma web de fisioterapia,
+  proyecto de tesis. Angular + Django REST Framework + MySQL.
+- [**lab-linux**](https://github.com/MadManJohnSmith/lab-linux): infraestructura Linux en
+  contenedores con control de acceso por roles, respaldos automatizados y monitoreo con
+  Prometheus y Grafana.
+- [**auracast-assistant**](https://github.com/MadManJohnSmith/auracast-assistant): asistente
+  open source para unirse a transmisiones Bluetooth LE Audio (Auracast) en Linux. En planeación.
 
-- **Nada de estado oculto.** Los servicios se manejan con scripts explícitos, no con un
-  supervisor que nadie puede inspeccionar cuando algo falla a las 3 de la mañana.
-- **Un fallo se avisa solo.** Si el servidor está caído, me entero por el móvil, no por
-  un cliente quejándose.
-- **El plan de recuperación se escribe antes de necesitarlo.** Cada proyecto tiene un
-  runbook con el triaje paso a paso.
+## Tecnologías
 
-### El teléfono ya no arranca Android, y aun así sirve
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Tecnologías: Lenguajes: Rust, Python, TypeScript, Dart, Bash, C#; Apps: Vue 3, Angular, Tauri 2, Flutter, Tailwind CSS; Backend y datos: Django REST Framework, SQLite, MySQL; Infraestructura: Linux, Docker, systemd, Tailscale, Cloudflare Zero Trust, Oracle Cloud; Calidad: GitHub Actions, Prometheus, Grafana">
+</p>
 
-El Poco X3 Pro que hace de servidor murió de **muerte súbita**, un fallo conocido de ese
-modelo: ya no arranca el sistema operativo. Lo que sí arranca es el recovery, y ahí vive
-todo el stack. No es un experimento de laboratorio: sirve medios y gestiona descargas a diario,
-con respaldos cifrados fuera del dispositivo.
+## Actividad
 
-La lección no es que los teléfonos sean mejores servidores. Es que **un teléfono que ya
-no da boot puede seguir siendo un servidor, con el suficiente cuidado** — y que el plan
-de recuperación se escribe antes de necesitarlo, no después.
+<p align="center">
+  <picture>
+    <img src="/github-metrics.svg" alt="Métricas de GitHub: actividad, repositorios, lenguajes y calendario de contribuciones">
+  </picture>
+</p>
 
-### Abierto a
+## Cómo trabajo
 
-Trabajo en sistemas, open source y automatización. Si tienes un proyecto donde importe que
-las cosas se reparen solas, escríbeme.
+| Nada de estado oculto | Los fallos se avisan solos | La recuperación se escribe antes |
+|---|---|---|
+| Servicios manejados con scripts explícitos que se pueden inspeccionar cuando algo falla. | Monitoreo y alertas para enterarme antes de que alguien más lo note. | Cada proyecto tiene su runbook con el triaje paso a paso. |
 
-<!-- LastFM Scrobbles -->
-[![Last.fm](https://lastfm-recently-played.vercel.app/api?user=MadManJohnSmith&count=5&width=512&loved=true&show_user=header&header_style=normal_stats&bg_color=000000)](https://www.last.fm/user/MadManJohnSmith)
-<!-- Spotify Stuff -->
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=12127984853&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://www.spotify-github-profile.kittinanx.com/api/view?uid=12127984853&redirect=true)
+---
+
+<p align="center">
+  Abierto a proyectos de sistemas, open source y automatización,<br>
+  sobre todo donde importe que las cosas funcionen y se recuperen solas.
+</p>
