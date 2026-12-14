@@ -1,95 +1,103 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Alan, MadManJohnSmith. Sistemas que se mantienen solos: infraestructura autogestionada, apps de escritorio y herramientas de ingeniería.">
+  <img src="assets/banner.svg" width="100%" alt="Alan, MadManJohnSmith. Systems that keep themselves running: self-hosted infrastructure, desktop apps and engineering tools.">
 </p>
 
 <p align="center">
-  <a href="#en-foco-syncify">En foco</a> ·
-  <a href="#proyectos">Proyectos</a> ·
-  <a href="#más-proyectos">Más proyectos</a> ·
-  <a href="#tecnologías">Tecnologías</a> ·
-  <a href="#actividad">Actividad</a> ·
-  <a href="#cómo-trabajo">Cómo trabajo</a>
+  <a href="#spotlight-syncify">Spotlight</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#more-projects">More projects</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#activity">Activity</a> ·
+  <a href="#how-i-work">How I work</a>
 </p>
 
-Construyo sistemas que se mantienen solos: servidores de bajo consumo que se recuperan sin
-supervisión, aplicaciones de escritorio que devuelven a cada persona el control de sus datos
-y herramientas que auditan código con evidencia verificable.
+I build systems that keep themselves running: low-power servers that recover without
+supervision, desktop apps that give people back control of their data, and tools that
+audit code with verifiable evidence.
 
-Me importa que el software sea fácil de entender, de observar y de recuperar cuando algo
-falla, y que cualquier otra persona pueda revisarlo.
+I care about software that is easy to understand, observe and recover when something
+breaks, and that anyone else can review.
 
-**Ahora mismo:** llevo Syncify hacia su salida de beta y sigo descifrando el formato
-binario de CATIA V5 en catpart-parser.
+**Currently:** taking Syncify out of beta and decoding the CATIA V5 binary format in
+catpart-parser.
 
-## En foco: Syncify
+## Spotlight: Syncify
 
 <p align="center">
   <a href="https://github.com/MadManJohnSmith/Syncify">
-    <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/dashboard.png" width="100%" alt="Panel de Syncify con el resumen de la biblioteca, las fuentes por servicio y las estadísticas de descarga">
+    <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/dashboard.png" width="100%" alt="Syncify dashboard with the library overview, sources per service and download statistics">
   </a>
 </p>
 
 <p align="center">
-  Toda tu biblioteca musical, en máxima calidad y bajo tu control.<br>
-  <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><strong>Descargar para Windows o Linux</strong></a> ·
-  <a href="https://github.com/MadManJohnSmith/Syncify">Ver el código</a>
+  <strong>Your entire music library. Maximum quality. Under your control.</strong><br>
+  Import from Qobuz, Tidal, Spotify, Deezer, SoundCloud and Apple Music, and keep real FLAC files<br>
+  with synced lyrics, ready for any player.
 </p>
-
-## Proyectos
 
 <p align="center">
-<a href="https://github.com/MadManJohnSmith/Syncify"><img src="assets/cards/syncify.svg" width="49%" alt="Syncify: Tu biblioteca musical en máxima calidad y bajo tu control: importa, migra y descarga desde seis servicios."></a>
-<a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/cards/ezarr-stack.svg" width="49%" alt="ezarr-stack: Servidor multimedia autogestionado para ARM64 y teléfonos Android reciclados, sin Docker ni systemd."></a>
+  <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><img src="assets/buttons/download-syncify.svg" height="44" alt="Download Syncify"></a>
+</p>
+
+## Projects
+
+<p align="center">
+<a href="https://github.com/MadManJohnSmith/Syncify"><img src="assets/cards/syncify.svg" width="49%" alt="Syncify: Your entire music library in maximum quality, under your control. Six streaming services."></a>
+<a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/cards/ezarr-stack.svg" width="49%" alt="ezarr-stack: Self-healing media server for ARM64 and recycled Android phones. No Docker, no open ports."></a>
 <br>
-<a href="https://github.com/MadManJohnSmith/catpart-parser"><img src="assets/cards/catpart-parser.svg" width="49%" alt="catpart-parser: Lee archivos CATIA V5 sin instalar CATIA, con un visor que corre en el navegador."></a>
-<a href="https://github.com/MadManJohnSmith/Improvement"><img src="assets/cards/improvement.svg" width="49%" alt="Improvement: Audita tu repositorio y verifica cada arreglo contra tus propias pruebas. El commit es tuyo."></a>
+<a href="https://github.com/MadManJohnSmith/catpart-parser"><img src="assets/cards/catpart-parser.svg" width="49%" alt="catpart-parser: Reads CATIA V5 files without CATIA. Renders a 756-part submarine right in your browser."></a>
+<a href="https://github.com/MadManJohnSmith/Improvement"><img src="assets/cards/improvement.svg" width="49%" alt="Improvement: Audits your repo and verifies every fix against your own tests. Run on three real codebases."></a>
 <br>
-<a href="https://github.com/MadManJohnSmith/IPG-Carla"><img src="assets/cards/ipg-carla.svg" width="49%" alt="IPG-Carla: Puente de co-simulación SIL/HIL asíncrono entre IPG CarMaker y CARLA Simulator."></a>
-<a href="https://github.com/MadManJohnSmith/oci-a1-capacity"><img src="assets/cards/oci-a1-capacity.svg" width="49%" alt="oci-a1-capacity: Consigue tu instancia OCI Ampere A1 sin vigilar la consola: reintenta, reconcilia y avisa."></a>
+<a href="https://github.com/MadManJohnSmith/IPG-Carla"><img src="assets/cards/ipg-carla.svg" width="49%" alt="IPG-Carla: Asynchronous SIL/HIL co-simulation bridge between IPG CarMaker and CARLA over UDP."></a>
+<a href="https://github.com/MadManJohnSmith/oci-a1-capacity"><img src="assets/cards/oci-a1-capacity.svg" width="49%" alt="oci-a1-capacity: Claims an OCI Ampere A1 instance for you: retries, reconciles safely and notifies you."></a>
 <br>
 </p>
 
-**Pruébalo sin instalar nada:**
-[visor de CATIA en el navegador](https://madmanjohnsmith.github.io/catpart-parser/viewer/viewer.html) ·
-[explorador de la arquitectura de ezarr-stack](https://madmanjohnsmith.github.io/ezarr-stack/) ·
-[LoboApp en la web](https://madmanjohnsmith.github.io/LoboApp/)
+### Try it live, no install needed
 
-## Más proyectos
+<p align="center">
+  <a href="https://madmanjohnsmith.github.io/catpart-parser/viewer/viewer.html"><img src="assets/buttons/catia-viewer.svg" height="44" alt="Open the CATIA viewer"></a>
+  <a href="https://madmanjohnsmith.github.io/ezarr-stack/"><img src="assets/buttons/ezarr-explorer.svg" height="44" alt="Explore ezarr-stack"></a>
+  <a href="https://madmanjohnsmith.github.io/LoboApp/"><img src="assets/buttons/loboapp-web.svg" height="44" alt="Try LoboApp"></a>
+</p>
 
-- [**LoboApp**](https://github.com/MadManJohnSmith/LoboApp): guía el proceso de titulación en la
-  BUAP como un recorrido por niveles. Sin conexión y sin cuenta. Flutter.
+## More projects
+
+- [**LoboApp**](https://github.com/MadManJohnSmith/LoboApp): guides BUAP students through their
+  graduation process as a level-by-level journey. Offline, no account needed. Flutter.
 - **RehabWeb** ([Web App](https://github.com/MadManJohnSmith/RehabWeb-WebApp) ·
-  [API](https://github.com/MadManJohnSmith/RehabWeb-Api)): plataforma web de fisioterapia,
-  proyecto de tesis. Angular + Django REST Framework + MySQL.
-- [**lab-linux**](https://github.com/MadManJohnSmith/lab-linux): infraestructura Linux en
-  contenedores con control de acceso por roles, respaldos automatizados y monitoreo con
-  Prometheus y Grafana.
-- [**auracast-assistant**](https://github.com/MadManJohnSmith/auracast-assistant): asistente
-  open source para unirse a transmisiones Bluetooth LE Audio (Auracast) en Linux. En planeación.
+  [API](https://github.com/MadManJohnSmith/RehabWeb-Api)): a physiotherapy web platform, built as
+  my thesis project. Angular + Django REST Framework + MySQL.
+- [**lab-linux**](https://github.com/MadManJohnSmith/lab-linux): containerized Linux
+  infrastructure with role-based access control, automated backups and Prometheus + Grafana
+  monitoring.
+- [**auracast-assistant**](https://github.com/MadManJohnSmith/auracast-assistant): an
+  open-source assistant to find and join Bluetooth LE Audio (Auracast) broadcasts on Linux.
+  In planning.
 
-## Tecnologías
+## Tech stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Tecnologías: Lenguajes: Rust, Python, TypeScript, Dart, Bash, C#; Apps: Vue 3, Angular, Tauri 2, Flutter, Tailwind CSS; Backend y datos: Django REST Framework, SQLite, MySQL; Infraestructura: Linux, Docker, systemd, Tailscale, Cloudflare Zero Trust, Oracle Cloud; Calidad: GitHub Actions, Prometheus, Grafana">
+  <img src="assets/stack.svg" width="100%" alt="Tech stack: Languages: Rust, Python, TypeScript, Dart, Bash, C#; Apps: Vue 3, Angular, Tauri 2, Flutter, Tailwind CSS; Backend &amp; data: Django REST Framework, SQLite, MySQL; Infrastructure: Linux, Docker, systemd, Tailscale, Cloudflare Zero Trust, Oracle Cloud; Quality &amp; ops: GitHub Actions, Prometheus, Grafana">
 </p>
 
-## Actividad
+## Activity
 
 <p align="center">
   <picture>
-    <img src="/github-metrics.svg" alt="Métricas de GitHub: actividad, repositorios, lenguajes y calendario de contribuciones">
+    <img src="/github-metrics.svg" alt="GitHub metrics: activity, repositories, languages and contribution calendar">
   </picture>
 </p>
 
-## Cómo trabajo
+## How I work
 
-| Nada de estado oculto | Los fallos se avisan solos | La recuperación se escribe antes |
+| No hidden state | Failures report themselves | Recovery is written first |
 |---|---|---|
-| Servicios manejados con scripts explícitos que se pueden inspeccionar cuando algo falla. | Monitoreo y alertas para enterarme antes de que alguien más lo note. | Cada proyecto tiene su runbook con el triaje paso a paso. |
+| Services run from explicit scripts you can inspect when something breaks. | Monitoring and alerts tell me before anyone else notices. | Every project ships a runbook with step-by-step triage. |
 
 ---
 
 <p align="center">
-  Abierto a proyectos de sistemas, open source y automatización,<br>
-  sobre todo donde importe que las cosas funcionen y se recuperen solas.
+  Open to collaborating on systems, open source and automation,<br>
+  especially where it matters that things keep running and recover on their own.
 </p>

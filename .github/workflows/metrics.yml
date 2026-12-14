@@ -1,10 +1,10 @@
 name: Metrics
 on:
-  # Actualización diaria
+  # Daily update
   schedule: [{cron: "0 0 * * *"}]
-  # Ejecución manual desde la pestaña Actions
+  # Manual run from the Actions tab
   workflow_dispatch:
-  # Al hacer push a main
+  # On push to main
   push: {branches: ["main"]}
 jobs:
   github-metrics:
