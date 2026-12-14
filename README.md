@@ -1,59 +1,80 @@
-### Hola, soy Alan
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Alan, MadManJohnSmith. Systems that keep themselves running: self-hosted infrastructure, desktop apps and engineering tools.">
+</p>
 
-Construyo sistemas que se mantienen solos. Me interesan los servidores pequeños, la
-automatización que no necesita que estés mirando, y el código que alguien más pueda auditar.
+<p align="center">
+  <a href="#spotlight-syncify">Spotlight</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#more-projects">More projects</a> ·
+  <a href="#activity">Activity</a> ·
+  <a href="#how-i-work">How I work</a>
+</p>
 
-### Lo que hago
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal intro: Alan (MadManJohnSmith) builds systems that keep themselves running. Currently taking Syncify out of beta and decoding the CATIA V5 binary format in catpart-parser.">
+</p>
 
-- **Servidores domésticos que no gastan nada.** El proyecto del que más presumo es
-  [ezarr-stack](https://github.com/MadManJohnSmith/ezarr-stack): un servidor completo de
-  medios y *arr corriendo **dentro de un teléfono Android muerto**. Chroot sobre TWRP,
-  sin Docker y sin systemd, 7 GB de RAM, consumo eléctrico ridículo.
-- **Software de escritorio.** [Syncify](https://github.com/MadManJohnSmith/Syncify) es una
-  app Tauri (Rust + Vue) para tener tu música en máxima calidad y bajo tu control:
-  importar, migrar y descargar tu catálogo desde Qobuz, Tidal, Spotify, Deezer y SoundCloud.
-- **Auditoría automática.** [Improvement](https://github.com/MadManJohnSmith/Improvement)
-  revisa un repositorio y repara lo que encuentra, con hallazgos verificados contra tus
-  propias pruebas en vez de suposiciones.
+## Spotlight: Syncify
 
-### Proyectos
+<p align="center">
+  <strong>Your entire music library. Maximum quality. Under your control.</strong><br>
+  Import, migrate and download your library from Qobuz, Tidal, Spotify, Deezer, SoundCloud and Apple Music,<br>
+  and keep real FLAC files with synced lyrics, ready for any player.
+</p>
 
-| | |
-|---|---|
-| [ezarr-stack](https://github.com/MadManJohnSmith/ezarr-stack) | Servidor de medios y *arr en Android con chroot. Instalable en un solo comando. |
-| [Syncify](https://github.com/MadManJohnSmith/Syncify) | Gestor de música FLAC en Rust + Vue + Tauri. |
-| [Improvement](https://github.com/MadManJohnSmith/Improvement) | Auditoría y reparación de repositorios con agentes locales. |
-| [oci-a1-capacity](https://github.com/MadManJohnSmith/oci-a1-capacity) | Instancia OCI Always Free que se recupera sola. |
-| [RehabWeb](https://github.com/MadManJohnSmith/RehabWeb-WebApp) · [API](https://github.com/MadManJohnSmith/RehabWeb-Api) | Proyecto de tesis: fisioterapia en web (Django + TypeScript). |
+<p align="center">
+  <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><img src="assets/buttons/download-syncify.svg" height="44" alt="Download Syncify"></a>
+</p>
 
-### Cómo trabajo
+## Projects
 
-Un par de reglas que se notan en el código:
+<p align="center">
+<a href="https://github.com/MadManJohnSmith/Syncify"><img src="assets/cards/syncify.svg" width="49%" alt="Syncify: Your entire music library in maximum quality, under your control. Six streaming services."></a>
+<a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/cards/ezarr-stack.svg" width="49%" alt="ezarr-stack: Self-healing media server for ARM64 and recycled Android phones. No Docker, no open ports."></a>
+<br>
+<a href="https://github.com/MadManJohnSmith/catpart-parser"><img src="assets/cards/catpart-parser.svg" width="49%" alt="catpart-parser: Reads CATIA V5 files without CATIA. Renders a 756-part submarine right in your browser."></a>
+<a href="https://github.com/MadManJohnSmith/Improvement"><img src="assets/cards/improvement.svg" width="49%" alt="Improvement: Audits your repo and verifies every fix against your own tests. Run on three real codebases."></a>
+<br>
+<a href="https://github.com/MadManJohnSmith/IPG-Carla"><img src="assets/cards/ipg-carla.svg" width="49%" alt="IPG-Carla: Asynchronous SIL/HIL co-simulation bridge between IPG CarMaker and CARLA over UDP."></a>
+<a href="https://github.com/MadManJohnSmith/oci-a1-capacity"><img src="assets/cards/oci-a1-capacity.svg" width="49%" alt="oci-a1-capacity: Claims an OCI Ampere A1 instance for you: retries, reconciles safely and notifies you."></a>
+<br>
+</p>
 
-- **Nada de estado oculto.** Los servicios se manejan con scripts explícitos, no con un
-  supervisor que nadie puede inspeccionar cuando algo falla a las 3 de la mañana.
-- **Un fallo se avisa solo.** Si el servidor está caído, me entero por el móvil, no por
-  un cliente quejándose.
-- **El plan de recuperación se escribe antes de necesitarlo.** Cada proyecto tiene un
-  runbook con el triaje paso a paso.
+### Try it live, no install needed
 
-### El teléfono ya no arranca Android, y aun así sirve
+<p align="center">
+  <a href="https://madmanjohnsmith.github.io/catpart-parser/viewer/viewer.html"><img src="assets/tickets/catia-viewer.svg" width="32%" alt="Admit one: Catia Viewer, opens in your browser"></a>
+  <a href="https://madmanjohnsmith.github.io/ezarr-stack/"><img src="assets/tickets/ezarr-explorer.svg" width="32%" alt="Admit one: Ezarr Explorer, opens in your browser"></a>
+  <a href="https://madmanjohnsmith.github.io/LoboApp/"><img src="assets/tickets/loboapp-web.svg" width="32%" alt="Admit one: Loboapp, opens in your browser"></a>
+</p>
 
-El Poco X3 Pro que hace de servidor murió de **muerte súbita**, un fallo conocido de ese
-modelo: ya no arranca el sistema operativo. Lo que sí arranca es el recovery, y ahí vive
-todo el stack. No es un experimento de laboratorio: sirve medios y gestiona descargas a diario,
-con respaldos cifrados fuera del dispositivo.
+<p align="center">
+  <a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/phone-server.svg" width="100%" alt="Employee of the month: my media server is a phone that can't boot Android anymore. It runs from recovery mode, comes back on its own after a restart, has zero open ports, checks itself every 5 seconds and draws under 5 watts."></a>
+</p>
 
-La lección no es que los teléfonos sean mejores servidores. Es que **un teléfono que ya
-no da boot puede seguir siendo un servidor, con el suficiente cuidado** — y que el plan
-de recuperación se escribe antes de necesitarlo, no después.
+## More projects
 
-### Abierto a
+- [**LoboApp**](https://github.com/MadManJohnSmith/LoboApp): guides BUAP students through their
+  graduation process as a level-by-level journey. Offline, no account needed. Flutter.
+- **RehabWeb** ([Web App](https://github.com/MadManJohnSmith/RehabWeb-WebApp) ·
+  [API](https://github.com/MadManJohnSmith/RehabWeb-Api)): a physiotherapy web platform, built as
+  my thesis project. Angular + Django REST Framework + MySQL.
 
-Trabajo en sistemas, open source y automatización. Si tienes un proyecto donde importe que
-las cosas se reparen solas, escríbeme.
+## Activity
 
-<!-- LastFM Scrobbles -->
-[![Last.fm](https://lastfm-recently-played.vercel.app/api?user=MadManJohnSmith&count=5&width=512&loved=true&show_user=header&header_style=normal_stats&bg_color=000000)](https://www.last.fm/user/MadManJohnSmith)
-<!-- Spotify Stuff -->
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=12127984853&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://www.spotify-github-profile.kittinanx.com/api/view?uid=12127984853&redirect=true)
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="Pulse: commits per day in public repositories over the last 30 days, redrawn daily.">
+</p>
+
+## How I work
+
+<p align="center">
+  <img src="assets/how-i-work.svg" width="100%" alt="How I work, as GitHub checks: no hidden state, failures report themselves, recovery is written first. All checks have passed.">
+</p>
+
+---
+
+<p align="center">
+  Open to collaborating on systems, open source and automation,<br>
+  especially where it matters that things keep running and recover on their own.
+</p>

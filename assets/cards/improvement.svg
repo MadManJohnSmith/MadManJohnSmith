@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Improvement: Audits your repo and verifies every fix against your own tests. Run on three real codebases.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.bg{fill:#ffffff;stroke:#d1d9e0} .t{fill:#1f2328} .d{fill:#3d444d} .m{fill:#59636e}
+.chip{fill:#eef1f4} .acc{fill:#1a7f4b} .bar{fill:#b8f5d0}
+@media (prefers-color-scheme: dark){
+ .bg{fill:#0d1117;stroke:#3d444d} .t{fill:#f0f6fc} .d{fill:#c9d1d9} .m{fill:#9198a1}
+ .chip{fill:#1b222c} .acc{fill:#b8f5d0}
+}
+</style>
+<rect class="bg" x="1" y="1" width="598" height="258" rx="14" stroke-width="2"/>
+<rect class="bar" x="36" y="28" width="40" height="6" rx="3"/>
+<text class="t" x="36" y="74" font-size="30" font-weight="700">Improvement</text>
+<text class="d" x="36" y="112" font-size="19">Audits your repo and verifies every fix against</text><text class="d" x="36" y="140" font-size="19">your own tests. Run on three real codebases.</text>
+<rect class="chip" x="36" y="184" width="85" height="32" rx="16"/><text class="d" x="50" y="205" font-size="16">Python</text><rect class="chip" x="131" y="184" width="114" height="32" rx="16"/><text class="d" x="145" y="205" font-size="16">AI agents</text>
+<text class="acc" x="564" y="74" font-size="15" font-weight="600" text-anchor="end">Beta · Apache-2.0</text>
+</svg>
