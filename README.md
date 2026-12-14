@@ -11,15 +11,9 @@
   <a href="#how-i-work">How I work</a>
 </p>
 
-I build systems that keep themselves running: low-power servers that recover without
-supervision, desktop apps that give people back control of their data, and tools that
-audit code with verifiable evidence.
-
-I care about software that is easy to understand, observe and recover when something
-breaks, and that anyone else can review.
-
-**Currently:** taking Syncify out of beta and decoding the CATIA V5 binary format in
-catpart-parser.
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal intro: Alan (MadManJohnSmith) builds systems that keep themselves running. Currently taking Syncify out of beta and decoding the CATIA V5 binary format in catpart-parser.">
+</p>
 
 ## Spotlight: Syncify
 
@@ -38,6 +32,17 @@ catpart-parser.
 <p align="center">
   <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><img src="assets/buttons/download-syncify.svg" height="44" alt="Download Syncify"></a>
 </p>
+
+<details>
+<summary><b>More screenshots</b></summary>
+<br>
+
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/library.png" alt="Syncify library: your whole catalog in one table"> | <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/lyrics.png" alt="Synced lyrics in the built-in player"> |
+| <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/downloads.png" alt="Download queue with threads and retries"> | <img src="https://raw.githubusercontent.com/MadManJohnSmith/Syncify/main/docs/screenshots/services.png" alt="Six services connected during onboarding"> |
+
+</details>
 
 ## Projects
 
@@ -61,6 +66,10 @@ catpart-parser.
   <a href="https://madmanjohnsmith.github.io/LoboApp/"><img src="assets/buttons/loboapp-web.svg" height="44" alt="Try LoboApp"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/phone-server.svg" width="100%" alt="Fun fact: my media server is a phone that can't boot Android anymore. A Poco X3 Pro hit that model's known sudden-death failure; recovery mode still boots and runs the whole stack, with encrypted off-device backups."></a>
+</p>
+
 ## More projects
 
 - [**LoboApp**](https://github.com/MadManJohnSmith/LoboApp): guides BUAP students through their
@@ -68,12 +77,6 @@ catpart-parser.
 - **RehabWeb** ([Web App](https://github.com/MadManJohnSmith/RehabWeb-WebApp) ·
   [API](https://github.com/MadManJohnSmith/RehabWeb-Api)): a physiotherapy web platform, built as
   my thesis project. Angular + Django REST Framework + MySQL.
-- [**lab-linux**](https://github.com/MadManJohnSmith/lab-linux): containerized Linux
-  infrastructure with role-based access control, automated backups and Prometheus + Grafana
-  monitoring.
-- [**auracast-assistant**](https://github.com/MadManJohnSmith/auracast-assistant): an
-  open-source assistant to find and join Bluetooth LE Audio (Auracast) broadcasts on Linux.
-  In planning.
 
 ## Tech stack
 
@@ -91,9 +94,15 @@ catpart-parser.
 
 ## How I work
 
+<details>
+<summary><b>Three rules you can see in the code</b></summary>
+<br>
+
 | No hidden state | Failures report themselves | Recovery is written first |
 |---|---|---|
 | Services run from explicit scripts you can inspect when something breaks. | Monitoring and alerts tell me before anyone else notices. | Every project ships a runbook with step-by-step triage. |
+
+</details>
 
 ---
 
