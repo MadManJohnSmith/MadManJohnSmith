@@ -17,14 +17,9 @@
 ## Spotlight: Syncify
 
 <p align="center">
-  <a href="https://github.com/MadManJohnSmith/Syncify">
-    <img src="assets/syncify-flow.svg" width="100%" alt="Syncify imports your library from Qobuz, Tidal, Spotify, Deezer, SoundCloud and Apple Music, matches tracks by ISRC, removes duplicates, verifies every file and saves a plain folder of FLAC files with synced lyrics and covers.">
-  </a>
-</p>
-
-<p align="center">
   <strong>Your entire music library. Maximum quality. Under your control.</strong><br>
-  Leave any streaming service without leaving your music behind.
+  Import, migrate and download your library from Qobuz, Tidal, Spotify, Deezer, SoundCloud and Apple Music,<br>
+  and keep real FLAC files with synced lyrics, ready for any player.
 </p>
 
 <p align="center">
@@ -54,7 +49,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/phone-server.svg" width="100%" alt="Fun fact: my media server is a phone that can't boot Android anymore. It starts from TWRP recovery on its own and runs the whole media stack with zero open ports, a self-healing loop every 5 seconds and under 5 watts."></a>
+  <a href="https://github.com/MadManJohnSmith/ezarr-stack"><img src="assets/phone-server.svg" width="100%" alt="Employee of the month: my media server is a phone that can't boot Android anymore. It runs from recovery mode, comes back on its own after a restart, has zero open ports, checks itself every 5 seconds and draws under 5 watts."></a>
 </p>
 
 ## More projects
@@ -68,13 +63,13 @@
 ## Activity
 
 <p align="center">
-  <img src="assets/activity.svg" width="100%" alt="Commit activity in public repositories over the last 30 days, refreshed daily.">
+  <img src="assets/activity.svg" width="100%" alt="Pulse: commits per day in public repositories over the last 30 days, redrawn daily.">
 </p>
 
 ## How I work
 
 <p align="center">
-  <img src="assets/man-alan.svg" width="100%" alt="How I work, as a manual page: no hidden state, failures report themselves, recovery is written first.">
+  <img src="assets/how-i-work.svg" width="100%" alt="How I work, as GitHub checks: no hidden state, failures report themselves, recovery is written first. All checks have passed.">
 </p>
 
 ---

@@ -1,4 +1,4 @@
-"""Render assets/activity.svg: a terminal-style summary of public commit activity.
+"""Render assets/activity.svg: public commit activity drawn as a heart-rate monitor.
 
 Runs in GitHub Actions with the default GITHUB_TOKEN; no personal token needed.
 Only public repositories are counted (the search query uses is:public).
@@ -75,75 +75,52 @@ else:
         json.dump({"total": total, "per_day": per_day, "per_repo": per_repo}, open(CACHE, "w"))
 active_days = sum(1 for n in per_day if n)
 
-# ---------- render ----------
-FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-rows, t, y = [], 0.4, 92
-
-
-def typed(i, prompt, text, color, y, t, cmd):
-    w = int(len(prompt + text) * 11.6) + 40
-    dur = 0.05 * len(text) if cmd else 0.25
-    pre = f'<tspan fill="{MINT}">{E(prompt)}</tspan>' if prompt else ""
-    return (f'<clipPath id="a{i}"><rect x="40" y="{y-22}" height="32" width="0"><animate attributeName="width" '
-            f'from="0" to="{w}" begin="{t:.2f}s" dur="{dur:.2f}s" fill="freeze"/></rect></clipPath>'
-            f'<text clip-path="url(#a{i})" x="44" y="{y}" fill="{color}" font-size="19">{pre}{E(text)}</text>'), dur
-
-
-def line(i, prompt, text, cmd=True, color=None):
-    global t, y
-    s, dur = typed(i, prompt, text, color or ("#e6edf3" if cmd else "#9198a1"), y, t, cmd)
-    rows.append(s)
-    t += dur + (0.3 if cmd else 0.4)
-    y += 36 if cmd else 44
-
-
-line(0, "$ ", f'git log --author=alan --since="{DAYS} days ago" --oneline | wc -l')
-line(1, "", f"{total:,} commits across public repos · active on {active_days} of the last {DAYS} days", cmd=False, color=MINT)
-line(2, "$ ", "activity --by-repo")
-
-top = per_repo[0][1] if per_repo else 1
-for name, n in per_repo:
-    bw = max(6, int(560 * n / top))
-    rows.append(
-        f'<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="{t:.2f}s" dur="0.2s" fill="freeze"/>'
-        f'<text x="44" y="{y}" fill="#c9d1d9" font-size="19">{E(name)}</text>'
-        f'<rect x="300" y="{y-17}" height="20" rx="3" fill="{MINT}" width="0"><animate attributeName="width" from="0" '
-        f'to="{bw}" begin="{t:.2f}s" dur="0.8s" fill="freeze"/></rect>'
-        f'<text x="{300+bw+14}" y="{y}" fill="#9198a1" font-size="17">{n:,}</text></g>')
-    t += 0.25
-    y += 32
-y += 12
-t += 0.4
-line(3, "$ ", "activity --by-day")
-
+# ---------- render: a heart-rate monitor of commits ----------
+FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
+W, H = 1200, 400
+X0, X1 = 48, 1152
+BASE = 300          # baseline of the trace
+AMP = 150           # tallest spike
 peak = max(per_day) or 1
-bar_w, gap, x0, h = 30, 6, 44, 90
-base_y = y + h - 10
-for i, n in enumerate(per_day):
-    bh = max(4, int(h * (n / peak) ** 0.5)) if n else 3
-    col = MINT if n else "#2a3440"
-    rows.append(
-        f'<rect x="{x0+i*(bar_w+gap)}" y="{base_y-bh}" width="{bar_w}" height="{bh}" rx="3" fill="{col}" opacity="0">'
-        f'<title>{days[i].isoformat()}: {n} commits</title>'
-        f'<animate attributeName="opacity" from="0" to="1" begin="{t+i*0.03:.2f}s" dur="0.2s" fill="freeze"/></rect>')
-fmt = lambda d: d.strftime("%b %d").replace(" 0", " ")
-rows.append(f'<text x="{x0}" y="{base_y+28}" fill="#59636e" font-size="15">{fmt(days[0])}</text>'
-            f'<text x="{x0+(DAYS-1)*(bar_w+gap)+bar_w}" y="{base_y+28}" fill="#59636e" font-size="15" text-anchor="end">{fmt(days[-1])}</text>')
-t += DAYS * 0.03 + 0.4
-y = base_y + 74
-rows.append(f'<text x="44" y="{y}" fill="#59636e" font-size="16"># refreshed daily by a GitHub Action · public repositories only · updated {today.isoformat()}</text>')
-height = y + 34
+step = (X1 - X0) / DAYS
 
-label = f"Activity in the last {DAYS} days: {total:,} commits across public repositories. " + \
-        "; ".join(f"{n}: {c:,}" for n, c in per_repo)
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 1200 {height}" width="1200" height="{height}" role="img" aria-label="{E(label)}">
-<style>text{{font-family:{FONT};white-space:pre}}</style>
-<rect width="1200" height="{height}" rx="14" fill="#0b0f14"/>
-<rect width="1200" height="40" rx="14" fill="#151b23"/><rect y="26" width="1200" height="14" fill="#151b23"/>
-<circle cx="28" cy="20" r="7" fill="#ff5f57"/><circle cx="52" cy="20" r="7" fill="#febc2e"/><circle cx="76" cy="20" r="7" fill="#28c840"/>
-<text x="600" y="26" fill="#9198a1" font-size="15" text-anchor="middle">alan@github: ~/activity</text>
-{"".join(rows)}
-</svg>'''
+pts = [(X0, BASE)]
+for i, n in enumerate(per_day):
+    x = X0 + i * step
+    h = AMP * (n / peak) ** 0.5 if n else 0
+    if h:
+        pts += [(x + step * .30, BASE), (x + step * .40, BASE + h * .12), (x + step * .50, BASE - h),
+                (x + step * .60, BASE + h * .22), (x + step * .70, BASE)]
+    pts.append((x + step, BASE))
+d = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in pts)
+length = sum(((pts[i + 1][0] - pts[i][0]) ** 2 + (pts[i + 1][1] - pts[i][1]) ** 2) ** .5 for i in range(len(pts) - 1))
+
+grid = "".join(f'<line x1="{x}" y1="120" x2="{x}" y2="{BASE + 40}" stroke="#12251c" stroke-width="1"/>' for x in range(X0, X1 + 1, 48))
+grid += "".join(f'<line x1="{X0}" y1="{y}" x2="{X1}" y2="{y}" stroke="#12251c" stroke-width="1"/>' for y in range(120, BASE + 41, 30))
+pi = per_day.index(max(per_day))
+px = min(max(X0 + pi * step + step * .5, X0 + 60), X1 - 60)
+fmt = lambda dd: dd.strftime("%b %d").replace(" 0", " ")
+repos_line = "   ·   ".join(f"{E(n)} {c:,}" for n, c in per_repo[:4])
+label = (f"Pulse: {total:,} commits in public repositories over the last {DAYS} days, active on {active_days} days. "
+         + "; ".join(f"{n}: {c:,}" for n, c in per_repo))
+
+svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{E(label)}">
+<style>text{{font-family:{FONT}}}</style>
+<defs><filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="{W}" height="{H}" rx="16" fill="#0b0f14"/>
+{grid}
+<text x="{X0}" y="58" fill="{MINT}" font-size="16" font-weight="600" letter-spacing="2">PULSE</text>
+<circle cx="{X0 + 82}" cy="52" r="6" fill="#ff5f57"><animate attributeName="opacity" values="1;.2;1" dur="1.1s" repeatCount="indefinite"/></circle>
+<text x="{X0}" y="88" fill="#9198a1" font-size="17">Commits per day in my public repositories, last {DAYS} days</text>
+<text x="{X1}" y="66" fill="#ffffff" font-size="44" font-weight="700" text-anchor="end">{total:,}</text>
+<text x="{X1}" y="94" fill="#9198a1" font-size="16" text-anchor="end">commits · active {active_days} of {DAYS} days</text>
+<path d="{d}" fill="none" stroke="{MINT}" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)" stroke-dasharray="{length:.0f}" stroke-dashoffset="{length:.0f}"><animate attributeName="stroke-dashoffset" from="{length:.0f}" to="0" dur="4s" fill="freeze"/></path>
+<circle r="5" fill="#ffffff" filter="url(#glow)"><animateMotion dur="4s" repeatCount="indefinite" path="{d}"/></circle>
+<text x="{px:.0f}" y="{BASE - AMP - 12}" fill="{MINT}" font-size="14" text-anchor="middle">{per_day[pi]:,} on {fmt(days[pi])}</text>
+<text x="{X0}" y="{BASE + 70}" fill="#59636e" font-size="15">{fmt(days[0])}</text>
+<text x="{W // 2}" y="{BASE + 70}" fill="#9198a1" font-size="15" text-anchor="middle">{repos_line}</text>
+<text x="{X1}" y="{BASE + 70}" fill="#59636e" font-size="15" text-anchor="end">{fmt(days[-1])} · redrawn daily</text>
+</svg>"""
 os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
 open(OUT, "w", encoding="utf-8").write(svg)
 print(label)
