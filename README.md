@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="#spotlight-syncify"><img src="assets/nav/spotlight.svg" width="160" alt="Spotlight"></a><a href="#projects"><img src="assets/nav/projects.svg" width="160" alt="Projects"></a><a href="#more-projects"><img src="assets/nav/more.svg" width="160" alt="More projects"></a><a href="#activity"><img src="assets/nav/activity.svg" width="160" alt="Activity"></a><a href="#how-i-work"><img src="assets/nav/how.svg" width="160" alt="How I work"></a>
+  <a href="#spotlight-syncify">Spotlight</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#more-projects">More projects</a> ·
+  <a href="#activity">Activity</a> ·
+  <a href="#how-i-work">How I work</a>
 </p>
 
 <p align="center">
@@ -19,8 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><img src="assets/buttons/download-syncify.svg" height="44" alt="Download Syncify"></a><br>
-  <sub>v0.6.5 · Windows installer and portable · Linux AppImage, DEB and tarball</sub>
+  <a href="https://github.com/MadManJohnSmith/Syncify/releases/latest"><img src="assets/buttons/download-syncify.svg" height="44" alt="Download Syncify"></a>
 </p>
 
 ## Projects
@@ -69,6 +72,9 @@
   <img src="assets/how-i-work.svg" width="100%" alt="How I work, as GitHub checks: no hidden state, failures report themselves, recovery is written first. All checks have passed.">
 </p>
 
+---
+
 <p align="center">
-  <img src="assets/open-sign.svg" width="100%" alt="OPEN to collaborating on systems, open source and automation, especially where things have to keep running and recover on their own.">
+  Open to collaborating on systems, open source and automation,<br>
+  especially where it matters that things keep running and recover on their own.
 </p>
